@@ -1,0 +1,41 @@
+customer,entity,row_ref,rule_id,reason
+alpha_capital,funds,funds:4,DQ02,fund LEI has a valid ISO 17442 check digit
+alpha_capital,instruments,instruments:1,DQ04,ISIN has a valid ISO 6166 check digit
+alpha_capital,instruments,instruments:2,DQ05,"asset class is one of EQUITY, BOND, FUND, DERIVATIVE"
+alpha_capital,positions,positions:76,DQ06,"no duplicate position for the same fund, ISIN and date"
+alpha_capital,positions,positions:73,DQ07,fund_id exists in the clean funds table
+alpha_capital,positions,positions:74,DQ07,fund_id exists in the clean funds table
+alpha_capital,positions,positions:75,DQ07,fund_id exists in the clean funds table
+alpha_capital,positions,positions:16,DQ08,ISIN exists in the clean instruments table
+alpha_capital,positions,positions:17,DQ08,ISIN exists in the clean instruments table
+alpha_capital,positions,positions:51,DQ08,ISIN exists in the clean instruments table
+alpha_capital,positions,positions:54,DQ08,ISIN exists in the clean instruments table
+alpha_capital,positions,positions:73,DQ08,ISIN exists in the clean instruments table
+alpha_capital,positions,positions:11,DQ09,market value is a number
+alpha_capital,positions,positions:13,DQ10,as-of date is a valid date and not in the future
+alpha_capital,transactions,transactions:211,DQ07,fund_id exists in the clean funds table
+alpha_capital,transactions,transactions:212,DQ07,fund_id exists in the clean funds table
+alpha_capital,transactions,transactions:1,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:13,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:17,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:28,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:59,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:62,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:73,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:124,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:133,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:135,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:142,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:153,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:165,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:176,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:177,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:179,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:199,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:202,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:207,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:210,DQ08,ISIN exists in the clean instruments table
+alpha_capital,transactions,transactions:213,DQ11,transaction ID is unique
+alpha_capital,transactions,transactions:8,DQ12,quantity and price are greater than zero
+alpha_capital,transactions,transactions:10,DQ13,side is BUY or SELL
+alpha_capital,transactions,transactions:12,DQ15,counterparty LEI has a valid ISO 17442 check digit

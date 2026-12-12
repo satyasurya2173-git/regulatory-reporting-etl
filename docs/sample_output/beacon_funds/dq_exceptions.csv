@@ -1,0 +1,12 @@
+customer,entity,row_ref,rule_id,reason
+beacon_funds,funds,funds:4,DQ01,fund_id is present
+beacon_funds,funds,funds:5,DQ03,base currency is a supported ISO 4217 code
+beacon_funds,positions,positions:61,DQ07,fund_id exists in the clean funds table
+beacon_funds,positions,positions:62,DQ07,fund_id exists in the clean funds table
+beacon_funds,positions,positions:63,DQ07,fund_id exists in the clean funds table
+beacon_funds,positions,positions:64,DQ07,fund_id exists in the clean funds table
+beacon_funds,positions,positions:5,DQ08,ISIN exists in the clean instruments table
+beacon_funds,transactions,transactions:181,DQ07,fund_id exists in the clean funds table
+beacon_funds,transactions,transactions:182,DQ07,fund_id exists in the clean funds table
+beacon_funds,transactions,transactions:63,DQ14,trade date is a valid date and not in the future
+beacon_funds,transactions,transactions:126,DQ14,trade date is a valid date and not in the future

@@ -1,0 +1,48 @@
+# Beacon Funds sends one nested JSON file. record_path says which list holds the records;
+# meta pulls a field from the parent record down onto each child record: [funds, id] means
+# "the id of the fund this holding sits inside", and it arrives as a column called funds.id.
+customer: beacon_funds
+format: json
+source_dir: ../../data/raw/beacon_funds
+file: beacon_extract.json
+entities:
+  funds:
+    record_path: [funds]
+    fields:
+      fund_id: id
+      fund_name: name
+      lei: {source: legalEntityId, transform: [upper]}
+      base_currency: {source: baseCcy, transform: [upper]}
+      nav: {source: nav.amount, transform: [number]}
+  instruments:
+    record_path: [securities]
+    fields:
+      isin: {source: isin, transform: [upper]}
+      instrument_name: description
+      asset_class: {source: type, transform: [upper, {map: {values: {FUTURE: DERIVATIVE}}}]}
+      currency: {source: currency, transform: [upper]}
+  positions:
+    record_path: [funds, holdings]
+    meta: [[funds, id]]
+    fields:
+      fund_id: funds.id
+      isin: {source: security.isin, transform: [upper]}
+      as_of_date: {source: asOf, transform: [date]}
+      quantity: {source: units, transform: [number]}
+      market_value: {source: marketValue.amount, transform: [number]}
+      notional_value: {source: notional, transform: [number]}
+      currency: {source: marketValue.ccy, transform: [upper]}
+  transactions:
+    record_path: [funds, trades]
+    meta: [[funds, id]]
+    fields:
+      txn_id: tradeId
+      fund_id: funds.id
+      isin: {source: isin, transform: [upper]}
+      trade_date: {source: tradeDate, transform: [date]}
+      side: {source: direction, transform: [upper]}
+      quantity: {source: units, transform: [number]}
+      price: {source: price.amount, transform: [number]}
+      currency: {source: price.ccy, transform: [upper]}
+      venue_mic: venueMic
+      counterparty_lei: {source: counterparty.lei, transform: [upper]}

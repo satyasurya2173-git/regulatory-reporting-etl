@@ -1,0 +1,45 @@
+# Alpha Capital sends four CSV files with their own column names.
+customer: alpha_capital
+format: csv
+source_dir: ../../data/raw/alpha_capital
+entities:
+  funds:
+    file: funds.csv
+    fields:
+      fund_id: Fund Code
+      fund_name: Fund Name
+      lei: {source: LEI Code, transform: [upper]}
+      base_currency: {source: Base Ccy, transform: [upper]}
+      nav: {source: NAV (Base), transform: [number]}
+  instruments:
+    file: instruments.csv
+    fields:
+      isin: {source: ISIN Code, transform: [upper]}
+      instrument_name: Security Description
+      asset_class:
+        source: Asset Type
+        transform: [upper, {map: {values: {FUTURE: DERIVATIVE}}}]
+      currency: {source: Ccy, transform: [upper]}
+  positions:
+    file: positions.csv
+    fields:
+      fund_id: Fund Code
+      isin: {source: ISIN Code, transform: [upper]}
+      as_of_date: {source: Position Date, transform: [{date: {format: "%d/%m/%Y"}}]}
+      quantity: {source: Qty, transform: [number]}
+      market_value: {source: Market Value, transform: [number]}
+      notional_value: {source: Notional, transform: [number]}
+      currency: {source: Ccy, transform: [upper]}
+  transactions:
+    file: transactions.csv
+    fields:
+      txn_id: Trade Ref
+      fund_id: Fund Code
+      isin: {source: ISIN Code, transform: [upper]}
+      trade_date: {source: Trade Date, transform: [{date: {format: "%d/%m/%Y"}}]}
+      side: {source: B/S, transform: [upper, {map: {values: {B: BUY, S: SELL}}}]}
+      quantity: {source: Qty, transform: [number]}
+      price: {source: Price, transform: [number]}
+      currency: {source: Ccy, transform: [upper]}
+      venue_mic: Venue
+      counterparty_lei: {source: Counterparty LEI, transform: [upper]}

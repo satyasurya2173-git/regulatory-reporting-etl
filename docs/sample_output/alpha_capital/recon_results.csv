@@ -1,0 +1,11 @@
+run_id,customer,check_id,description,expected,actual,passed
+20261212T095043Z-59201f,alpha_capital,R01,funds: source rows = loaded + quarantined,4.0,4.0,1
+20261212T095043Z-59201f,alpha_capital,R02,instruments: source rows = loaded + quarantined,30.0,30.0,1
+20261212T095043Z-59201f,alpha_capital,R03,positions: source rows = loaded + quarantined,76.0,76.0,1
+20261212T095043Z-59201f,alpha_capital,R04,transactions: source rows = loaded + quarantined,213.0,213.0,1
+20261212T095043Z-59201f,alpha_capital,R05,positions: market value total = loaded + quarantined,78544794.88000001,78544794.88,1
+20261212T095043Z-59201f,alpha_capital,R06,transactions: notional total = loaded + quarantined,60933408.31,60933408.31,1
+20261212T095043Z-59201f,alpha_capital,R07,no loaded position/transaction points to a missing fund,0.0,0.0,1
+20261212T095043Z-59201f,alpha_capital,R08,no loaded position/transaction points to a missing instrument,0.0,0.0,1
+20261212T095043Z-59201f,alpha_capital,R09,no duplicate position keys in the database,0.0,0.0,1
+20261212T095043Z-59201f,alpha_capital,R10,AIFMD report NAV total = funds table NAV total,89617878.53999999,89617878.53999999,1

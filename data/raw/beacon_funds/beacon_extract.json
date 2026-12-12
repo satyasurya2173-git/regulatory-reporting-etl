@@ -1,0 +1,3908 @@
+{
+  "provider": "Beacon Funds Admin",
+  "extractDate": "2026-11-30",
+  "securities": [
+    {
+      "isin": "NLDR6LE0H4E0",
+      "description": "Equity Security 001",
+      "type": "equity",
+      "currency": "EUR"
+    },
+    {
+      "isin": "NLGO129RLQE4",
+      "description": "Bond Security 002",
+      "type": "bond",
+      "currency": "EUR"
+    },
+    {
+      "isin": "IEN9766REGQ7",
+      "description": "Equity Security 003",
+      "type": "equity",
+      "currency": "USD"
+    },
+    {
+      "isin": "IEIB2KSL7335",
+      "description": "Equity Security 004",
+      "type": "equity",
+      "currency": "USD"
+    },
+    {
+      "isin": "DEMD26HSWZ81",
+      "description": "Equity Security 005",
+      "type": "equity",
+      "currency": "GBP"
+    },
+    {
+      "isin": "IEC27NGXCEY5",
+      "description": "Equity Security 006",
+      "type": "equity",
+      "currency": "EUR"
+    },
+    {
+      "isin": "IEWO6CY2ZG65",
+      "description": "Equity Security 007",
+      "type": "equity",
+      "currency": "USD"
+    },
+    {
+      "isin": "DEM7WCRC9MT8",
+      "description": "Fund Security 008",
+      "type": "fund",
+      "currency": "GBP"
+    },
+    {
+      "isin": "IEPLD3SB9WQ0",
+      "description": "Bond Security 009",
+      "type": "bond",
+      "currency": "USD"
+    },
+    {
+      "isin": "IE58QGG4SSI5",
+      "description": "Bond Security 010",
+      "type": "bond",
+      "currency": "EUR"
+    },
+    {
+      "isin": "NLZJ2SSHSJA8",
+      "description": "Equity Security 011",
+      "type": "equity",
+      "currency": "USD"
+    },
+    {
+      "isin": "FRYEWFPL5L47",
+      "description": "Future Security 012",
+      "type": "future",
+      "currency": "USD"
+    },
+    {
+      "isin": "NLJXC8U625W7",
+      "description": "Equity Security 013",
+      "type": "equity",
+      "currency": "EUR"
+    },
+    {
+      "isin": "DEV8TQ1GOWY4",
+      "description": "Future Security 014",
+      "type": "future",
+      "currency": "GBP"
+    },
+    {
+      "isin": "FRXQF6SLSOL7",
+      "description": "Equity Security 015",
+      "type": "equity",
+      "currency": "EUR"
+    },
+    {
+      "isin": "DE14REMUU7G9",
+      "description": "Fund Security 016",
+      "type": "fund",
+      "currency": "USD"
+    },
+    {
+      "isin": "IEYQ0QAABNF4",
+      "description": "Bond Security 017",
+      "type": "bond",
+      "currency": "GBP"
+    },
+    {
+      "isin": "DEP3LR9PTAH2",
+      "description": "Equity Security 018",
+      "type": "equity",
+      "currency": "EUR"
+    },
+    {
+      "isin": "FRROJYG8DL68",
+      "description": "Equity Security 019",
+      "type": "equity",
+      "currency": "GBP"
+    },
+    {
+      "isin": "NLO0M8FONYZ0",
+      "description": "Bond Security 020",
+      "type": "bond",
+      "currency": "USD"
+    },
+    {
+      "isin": "DES3V08QBD82",
+      "description": "Fund Security 021",
+      "type": "fund",
+      "currency": "GBP"
+    },
+    {
+      "isin": "NLB9NEV58KJ0",
+      "description": "Bond Security 022",
+      "type": "bond",
+      "currency": "GBP"
+    },
+    {
+      "isin": "NL7IPU1E0ZZ4",
+      "description": "Future Security 023",
+      "type": "future",
+      "currency": "EUR"
+    },
+    {
+      "isin": "DEGLZPZBPT75",
+      "description": "Equity Security 024",
+      "type": "equity",
+      "currency": "USD"
+    },
+    {
+      "isin": "NLKLKRGWQ114",
+      "description": "Equity Security 025",
+      "type": "equity",
+      "currency": "GBP"
+    }
+  ],
+  "funds": [
+    {
+      "id": "BCN-EQ",
+      "name": "Beacon European Equity",
+      "legalEntityId": "INI300K3YS90XQDBD233",
+      "baseCcy": "EUR",
+      "nav": {
+        "amount": 24009202.38,
+        "ccy": "EUR"
+      },
+      "holdings": [
+        {
+          "security": {
+            "isin": "IE58QGG4SSI5"
+          },
+          "asOf": "2026-11-30",
+          "units": 5360,
+          "marketValue": {
+            "amount": 1309501.6,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLO0M8FONYZ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 11420,
+          "marketValue": {
+            "amount": 2770263.6,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLJXC8U625W7"
+          },
+          "asOf": "2026-11-30",
+          "units": 10050,
+          "marketValue": {
+            "amount": 1965177.0,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEC27NGXCEY5"
+          },
+          "asOf": "2026-11-30",
+          "units": 16335,
+          "marketValue": {
+            "amount": 3546818.55,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "LUZECWRJ9QS5"
+          },
+          "asOf": "2026-11-30",
+          "units": -9840,
+          "marketValue": {
+            "amount": -408261.6,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLKLKRGWQ114"
+          },
+          "asOf": "2026-11-30",
+          "units": -5575,
+          "marketValue": {
+            "amount": -606671.5,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRYEWFPL5L47"
+          },
+          "asOf": "2026-11-30",
+          "units": 15763,
+          "marketValue": {
+            "amount": 1024279.74,
+            "ccy": "USD"
+          },
+          "notional": 7721054.47
+        },
+        {
+          "security": {
+            "isin": "NLDR6LE0H4E0"
+          },
+          "asOf": "2026-11-30",
+          "units": 10389,
+          "marketValue": {
+            "amount": 334006.35,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLGO129RLQE4"
+          },
+          "asOf": "2026-11-30",
+          "units": 19575,
+          "marketValue": {
+            "amount": 1485351.0,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEPLD3SB9WQ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 1656,
+          "marketValue": {
+            "amount": 370248.48,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEM7WCRC9MT8"
+          },
+          "asOf": "2026-11-30",
+          "units": 13504,
+          "marketValue": {
+            "amount": 2465020.16,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEYQ0QAABNF4"
+          },
+          "asOf": "2026-11-30",
+          "units": 15854,
+          "marketValue": {
+            "amount": 1060949.68,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NL7IPU1E0ZZ4"
+          },
+          "asOf": "2026-11-30",
+          "units": 19689,
+          "marketValue": {
+            "amount": 2452264.95,
+            "ccy": "EUR"
+          },
+          "notional": 17581623.75
+        },
+        {
+          "security": {
+            "isin": "DE14REMUU7G9"
+          },
+          "asOf": "2026-11-30",
+          "units": 3577,
+          "marketValue": {
+            "amount": 855153.39,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DES3V08QBD82"
+          },
+          "asOf": "2026-11-30",
+          "units": 4509,
+          "marketValue": {
+            "amount": 796785.39,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRROJYG8DL68"
+          },
+          "asOf": "2026-11-30",
+          "units": 9516,
+          "marketValue": {
+            "amount": 315265.08,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEP3LR9PTAH2"
+          },
+          "asOf": "2026-11-30",
+          "units": 14738,
+          "marketValue": {
+            "amount": 171697.7,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRXQF6SLSOL7"
+          },
+          "asOf": "2026-11-30",
+          "units": 18194,
+          "marketValue": {
+            "amount": 3338053.18,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEWO6CY2ZG65"
+          },
+          "asOf": "2026-11-30",
+          "units": 9846,
+          "marketValue": {
+            "amount": 685084.68,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLZJ2SSHSJA8"
+          },
+          "asOf": "2026-11-30",
+          "units": 4406,
+          "marketValue": {
+            "amount": 825596.28,
+            "ccy": "USD"
+          },
+          "notional": null
+        }
+      ],
+      "trades": [
+        {
+          "tradeId": "BT828606",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-12",
+          "direction": "Buy",
+          "units": 1099,
+          "price": {
+            "amount": 45.32,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT369471",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-09",
+          "direction": "Sell",
+          "units": 701,
+          "price": {
+            "amount": 228.64,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT954126",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-03",
+          "direction": "Sell",
+          "units": 1618,
+          "price": {
+            "amount": 75.26,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT263642",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 3331,
+          "price": {
+            "amount": 225.02,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT924193",
+          "isin": "NLO0M8FONYZ0",
+          "tradeDate": "2026-11-12",
+          "direction": "Sell",
+          "units": 4226,
+          "price": {
+            "amount": 232.4,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT181357",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-02",
+          "direction": "Sell",
+          "units": 4159,
+          "price": {
+            "amount": 32.63,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT398309",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-17",
+          "direction": "Sell",
+          "units": 3010,
+          "price": {
+            "amount": 54.52,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT291077",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-24",
+          "direction": "Sell",
+          "units": 3727,
+          "price": {
+            "amount": 230.79,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT631271",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-19",
+          "direction": "Sell",
+          "units": 4455,
+          "price": {
+            "amount": 25.21,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT204788",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-03",
+          "direction": "Buy",
+          "units": 1644,
+          "price": {
+            "amount": 37.71,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT551355",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-13",
+          "direction": "Sell",
+          "units": 4100,
+          "price": {
+            "amount": 219.34,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT347589",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-17",
+          "direction": "Sell",
+          "units": 1319,
+          "price": {
+            "amount": 220.72,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT924468",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 2200,
+          "price": {
+            "amount": 91.11,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT520559",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-05",
+          "direction": "Buy",
+          "units": 2162,
+          "price": {
+            "amount": 195.83,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT565033",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-14",
+          "direction": "Buy",
+          "units": 271,
+          "price": {
+            "amount": 246.26,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT757067",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-03",
+          "direction": "Sell",
+          "units": 3151,
+          "price": {
+            "amount": 224.15,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT778957",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-12",
+          "direction": "Sell",
+          "units": 4634,
+          "price": {
+            "amount": 160.06,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT238217",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-12",
+          "direction": "Buy",
+          "units": 4051,
+          "price": {
+            "amount": 169.73,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT529079",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-13",
+          "direction": "Sell",
+          "units": 3426,
+          "price": {
+            "amount": 20.67,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT240936",
+          "isin": "NL7IPU1E0ZZ4",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 1668,
+          "price": {
+            "amount": 168.02,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT384253",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-24",
+          "direction": "Sell",
+          "units": 1427,
+          "price": {
+            "amount": 15.8,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT774899",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-18",
+          "direction": "Buy",
+          "units": 1128,
+          "price": {
+            "amount": 121.37,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT996655",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-20",
+          "direction": "Buy",
+          "units": 4409,
+          "price": {
+            "amount": 85.49,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT696645",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-11",
+          "direction": "Buy",
+          "units": 2338,
+          "price": {
+            "amount": 78.79,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT226608",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 2609,
+          "price": {
+            "amount": 235.35,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT114777",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 2732,
+          "price": {
+            "amount": 115.36,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT516892",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 1596,
+          "price": {
+            "amount": 17.92,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT223887",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-22",
+          "direction": "Buy",
+          "units": 684,
+          "price": {
+            "amount": 195.81,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT826680",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-06",
+          "direction": "Sell",
+          "units": 2168,
+          "price": {
+            "amount": 13.6,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT292347",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 914,
+          "price": {
+            "amount": 22.94,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT221067",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 2334,
+          "price": {
+            "amount": 90.84,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT171593",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-21",
+          "direction": "Sell",
+          "units": 4011,
+          "price": {
+            "amount": 18.18,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT748216",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-19",
+          "direction": "Buy",
+          "units": 4857,
+          "price": {
+            "amount": 218.25,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT718605",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-11",
+          "direction": "Buy",
+          "units": 846,
+          "price": {
+            "amount": 149.93,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT960280",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-10",
+          "direction": "Sell",
+          "units": 4480,
+          "price": {
+            "amount": 69.19,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT406761",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-02",
+          "direction": "Sell",
+          "units": 4849,
+          "price": {
+            "amount": 20.37,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT808552",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-09",
+          "direction": "Sell",
+          "units": 272,
+          "price": {
+            "amount": 20.88,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT430763",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-06",
+          "direction": "Buy",
+          "units": 353,
+          "price": {
+            "amount": 65.56,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT387299",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-06",
+          "direction": "Buy",
+          "units": 1662,
+          "price": {
+            "amount": 81.22,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT204196",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-13",
+          "direction": "Buy",
+          "units": 2460,
+          "price": {
+            "amount": 147.12,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT341836",
+          "isin": "NLZJ2SSHSJA8",
+          "tradeDate": "2026-11-09",
+          "direction": "Sell",
+          "units": 2709,
+          "price": {
+            "amount": 97.62,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT200594",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-02",
+          "direction": "Sell",
+          "units": 2660,
+          "price": {
+            "amount": 240.09,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT893174",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-24",
+          "direction": "Buy",
+          "units": 940,
+          "price": {
+            "amount": 89.41,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT202523",
+          "isin": "NLO0M8FONYZ0",
+          "tradeDate": "2026-11-02",
+          "direction": "Buy",
+          "units": 3716,
+          "price": {
+            "amount": 37.56,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT591006",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 2488,
+          "price": {
+            "amount": 185.07,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT691221",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-26",
+          "direction": "Buy",
+          "units": 2285,
+          "price": {
+            "amount": 96.65,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT192361",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 761,
+          "price": {
+            "amount": 53.02,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT775914",
+          "isin": "NL7IPU1E0ZZ4",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 3510,
+          "price": {
+            "amount": 70.61,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT688837",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 4941,
+          "price": {
+            "amount": 85.83,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT498924",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-14",
+          "direction": "Buy",
+          "units": 1761,
+          "price": {
+            "amount": 48.19,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT922016",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 3422,
+          "price": {
+            "amount": 168.04,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT476977",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-22",
+          "direction": "Buy",
+          "units": 3771,
+          "price": {
+            "amount": 143.54,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT233800",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-05",
+          "direction": "Buy",
+          "units": 4096,
+          "price": {
+            "amount": 205.43,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT439446",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-27",
+          "direction": "Sell",
+          "units": 386,
+          "price": {
+            "amount": 151.75,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT138993",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-08",
+          "direction": "Sell",
+          "units": 3032,
+          "price": {
+            "amount": 71.92,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT747955",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-16",
+          "direction": "Sell",
+          "units": 359,
+          "price": {
+            "amount": 125.27,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT384047",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 2959,
+          "price": {
+            "amount": 35.11,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT456362",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-20",
+          "direction": "Sell",
+          "units": 2237,
+          "price": {
+            "amount": 237.09,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT865395",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 3866,
+          "price": {
+            "amount": 87.08,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT779381",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-02",
+          "direction": "Sell",
+          "units": 3542,
+          "price": {
+            "amount": 159.07,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "BCN-FI",
+      "name": "Beacon Fixed Income",
+      "legalEntityId": "S6HR002SBCGFGSVB2H36",
+      "baseCcy": "EUR",
+      "nav": {
+        "amount": 21483562.51,
+        "ccy": "EUR"
+      },
+      "holdings": [
+        {
+          "security": {
+            "isin": "DES3V08QBD82"
+          },
+          "asOf": "2026-11-30",
+          "units": 19768,
+          "marketValue": {
+            "amount": 1826760.88,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEIB2KSL7335"
+          },
+          "asOf": "2026-11-30",
+          "units": 17095,
+          "marketValue": {
+            "amount": 2394667.6,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEV8TQ1GOWY4"
+          },
+          "asOf": "2026-11-30",
+          "units": 6365,
+          "marketValue": {
+            "amount": 693594.05,
+            "ccy": "GBP"
+          },
+          "notional": 3227444.66
+        },
+        {
+          "security": {
+            "isin": "FRXQF6SLSOL7"
+          },
+          "asOf": "2026-11-30",
+          "units": 17934,
+          "marketValue": {
+            "amount": 1034791.8,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLJXC8U625W7"
+          },
+          "asOf": "2026-11-30",
+          "units": 4465,
+          "marketValue": {
+            "amount": 390285.65,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLZJ2SSHSJA8"
+          },
+          "asOf": "2026-11-30",
+          "units": 11991,
+          "marketValue": {
+            "amount": 2321697.42,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLDR6LE0H4E0"
+          },
+          "asOf": "2026-11-30",
+          "units": 6900,
+          "marketValue": {
+            "amount": 462990.0,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLO0M8FONYZ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 13724,
+          "marketValue": {
+            "amount": 2431618.32,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEMD26HSWZ81"
+          },
+          "asOf": "2026-11-30",
+          "units": 5316,
+          "marketValue": {
+            "amount": 1172603.28,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NL7IPU1E0ZZ4"
+          },
+          "asOf": "2026-11-30",
+          "units": 12682,
+          "marketValue": {
+            "amount": 297139.26,
+            "ccy": "EUR"
+          },
+          "notional": 1045002.57
+        },
+        {
+          "security": {
+            "isin": "IEC27NGXCEY5"
+          },
+          "asOf": "2026-11-30",
+          "units": 17690,
+          "marketValue": {
+            "amount": 2194267.6,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLGO129RLQE4"
+          },
+          "asOf": "2026-11-30",
+          "units": 1604,
+          "marketValue": {
+            "amount": 74120.84,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRYEWFPL5L47"
+          },
+          "asOf": "2026-11-30",
+          "units": 3973,
+          "marketValue": {
+            "amount": 280732.18,
+            "ccy": "USD"
+          },
+          "notional": 1584841.36
+        },
+        {
+          "security": {
+            "isin": "DEM7WCRC9MT8"
+          },
+          "asOf": "2026-11-30",
+          "units": 11153,
+          "marketValue": {
+            "amount": 2253798.24,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRROJYG8DL68"
+          },
+          "asOf": "2026-11-30",
+          "units": 4587,
+          "marketValue": {
+            "amount": 396821.37,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEGLZPZBPT75"
+          },
+          "asOf": "2026-11-30",
+          "units": 6257,
+          "marketValue": {
+            "amount": 925973.43,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IE58QGG4SSI5"
+          },
+          "asOf": "2026-11-30",
+          "units": 16913,
+          "marketValue": {
+            "amount": 897065.52,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEWO6CY2ZG65"
+          },
+          "asOf": "2026-11-30",
+          "units": 5999,
+          "marketValue": {
+            "amount": 584362.59,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEYQ0QAABNF4"
+          },
+          "asOf": "2026-11-30",
+          "units": -7133,
+          "marketValue": {
+            "amount": -1110037.46,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLB9NEV58KJ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 3394,
+          "marketValue": {
+            "amount": 385965.68,
+            "ccy": "GBP"
+          },
+          "notional": null
+        }
+      ],
+      "trades": [
+        {
+          "tradeId": "BT853660",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-06",
+          "direction": "Sell",
+          "units": 3989,
+          "price": {
+            "amount": 214.95,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT269159",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-04",
+          "direction": "Sell",
+          "units": 2161,
+          "price": {
+            "amount": 182.42,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT971166",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2027-01-15",
+          "direction": "Sell",
+          "units": 4683,
+          "price": {
+            "amount": 98.6,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT133327",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-13",
+          "direction": "Sell",
+          "units": 2311,
+          "price": {
+            "amount": 139.93,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT379888",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-22",
+          "direction": "Buy",
+          "units": 1096,
+          "price": {
+            "amount": 58.83,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT532520",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-23",
+          "direction": "Buy",
+          "units": 2723,
+          "price": {
+            "amount": 133.27,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT863968",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-20",
+          "direction": "Sell",
+          "units": 101,
+          "price": {
+            "amount": 232.8,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT352569",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-25",
+          "direction": "Sell",
+          "units": 4618,
+          "price": {
+            "amount": 197.15,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT345340",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 4467,
+          "price": {
+            "amount": 216.15,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT223648",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-16",
+          "direction": "Buy",
+          "units": 2892,
+          "price": {
+            "amount": 143.7,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT255126",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-14",
+          "direction": "Buy",
+          "units": 4169,
+          "price": {
+            "amount": 139.96,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT549010",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-23",
+          "direction": "Sell",
+          "units": 624,
+          "price": {
+            "amount": 156.08,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT113394",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-12",
+          "direction": "Buy",
+          "units": 2231,
+          "price": {
+            "amount": 144.45,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT903385",
+          "isin": "NLZJ2SSHSJA8",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 1282,
+          "price": {
+            "amount": 152.17,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT398845",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-04",
+          "direction": "Buy",
+          "units": 4615,
+          "price": {
+            "amount": 8.03,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT892095",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-11",
+          "direction": "Sell",
+          "units": 2338,
+          "price": {
+            "amount": 233.49,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT609280",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-04",
+          "direction": "Sell",
+          "units": 2218,
+          "price": {
+            "amount": 102.41,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT647565",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-10",
+          "direction": "Sell",
+          "units": 2034,
+          "price": {
+            "amount": 185.04,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT338363",
+          "isin": "NLZJ2SSHSJA8",
+          "tradeDate": "2026-11-02",
+          "direction": "Buy",
+          "units": 2798,
+          "price": {
+            "amount": 79.3,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT933411",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 2318,
+          "price": {
+            "amount": 7.95,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT657291",
+          "isin": "NLZJ2SSHSJA8",
+          "tradeDate": "2026-11-20",
+          "direction": "Buy",
+          "units": 78,
+          "price": {
+            "amount": 74.03,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT659152",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-17",
+          "direction": "Buy",
+          "units": 626,
+          "price": {
+            "amount": 187.82,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT820560",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-28",
+          "direction": "Sell",
+          "units": 3923,
+          "price": {
+            "amount": 242.4,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT771381",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-23",
+          "direction": "Sell",
+          "units": 4126,
+          "price": {
+            "amount": 97.07,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT944212",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 931,
+          "price": {
+            "amount": 141.32,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT192815",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-22",
+          "direction": "Sell",
+          "units": 4255,
+          "price": {
+            "amount": 239.93,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT712577",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 1875,
+          "price": {
+            "amount": 15.92,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT754950",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-21",
+          "direction": "Buy",
+          "units": 4925,
+          "price": {
+            "amount": 124.78,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT122585",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-25",
+          "direction": "Sell",
+          "units": 2308,
+          "price": {
+            "amount": 105.86,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT450648",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-19",
+          "direction": "Sell",
+          "units": 3212,
+          "price": {
+            "amount": 25.13,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT935905",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 1629,
+          "price": {
+            "amount": 39.67,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT677414",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-05",
+          "direction": "Buy",
+          "units": 3333,
+          "price": {
+            "amount": 226.6,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT782203",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-21",
+          "direction": "Sell",
+          "units": 176,
+          "price": {
+            "amount": 71.5,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT530926",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 1497,
+          "price": {
+            "amount": 71.98,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT587641",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 4288,
+          "price": {
+            "amount": 240.78,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT289220",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-28",
+          "direction": "Sell",
+          "units": 460,
+          "price": {
+            "amount": 105.39,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT941249",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-05",
+          "direction": "Buy",
+          "units": 1941,
+          "price": {
+            "amount": 185.9,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT712985",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-06",
+          "direction": "Sell",
+          "units": 1353,
+          "price": {
+            "amount": 229.47,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT278825",
+          "isin": "NLB9NEV58KJ0",
+          "tradeDate": "2026-11-21",
+          "direction": "Sell",
+          "units": 4355,
+          "price": {
+            "amount": 107.72,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT930675",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 1079,
+          "price": {
+            "amount": 182.32,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT997831",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-12",
+          "direction": "Sell",
+          "units": 2261,
+          "price": {
+            "amount": 9.84,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT454583",
+          "isin": "NL7IPU1E0ZZ4",
+          "tradeDate": "2026-11-02",
+          "direction": "Sell",
+          "units": 1882,
+          "price": {
+            "amount": 156.75,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT341879",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-20",
+          "direction": "Buy",
+          "units": 958,
+          "price": {
+            "amount": 54.81,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT895467",
+          "isin": "NLGO129RLQE4",
+          "tradeDate": "2026-11-21",
+          "direction": "Buy",
+          "units": 2925,
+          "price": {
+            "amount": 123.72,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT703249",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-15",
+          "direction": "Sell",
+          "units": 4510,
+          "price": {
+            "amount": 53.59,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT837246",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-19",
+          "direction": "Sell",
+          "units": 41,
+          "price": {
+            "amount": 154.63,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT283441",
+          "isin": "NLB9NEV58KJ0",
+          "tradeDate": "2026-11-08",
+          "direction": "Buy",
+          "units": 2343,
+          "price": {
+            "amount": 9.6,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT655773",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-16",
+          "direction": "Buy",
+          "units": 2952,
+          "price": {
+            "amount": 157.91,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT319777",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-04",
+          "direction": "Buy",
+          "units": 596,
+          "price": {
+            "amount": 199.33,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT284844",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-15",
+          "direction": "Buy",
+          "units": 3963,
+          "price": {
+            "amount": 16.5,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT828719",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-23",
+          "direction": "Sell",
+          "units": 2079,
+          "price": {
+            "amount": 109.06,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT835200",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 3079,
+          "price": {
+            "amount": 181.57,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT189272",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-16",
+          "direction": "Buy",
+          "units": 3180,
+          "price": {
+            "amount": 48.04,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT905219",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-12",
+          "direction": "Sell",
+          "units": 2133,
+          "price": {
+            "amount": 131.29,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT661574",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-02",
+          "direction": "Buy",
+          "units": 1441,
+          "price": {
+            "amount": 196.84,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT826646",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-10",
+          "direction": "Sell",
+          "units": 3451,
+          "price": {
+            "amount": 84.46,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT331051",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-25",
+          "direction": "Sell",
+          "units": 2517,
+          "price": {
+            "amount": 41.42,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT280578",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-02",
+          "direction": "Buy",
+          "units": 2479,
+          "price": {
+            "amount": 163.23,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT386394",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-08",
+          "direction": "Buy",
+          "units": 762,
+          "price": {
+            "amount": 193.17,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT457971",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-08",
+          "direction": "Buy",
+          "units": 4358,
+          "price": {
+            "amount": 232.67,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "BCN-MA",
+      "name": "Beacon Multi-Asset",
+      "legalEntityId": "K46100KKC8RDHRKLAX41",
+      "baseCcy": "EUR",
+      "nav": {
+        "amount": 20759077.92,
+        "ccy": "EUR"
+      },
+      "holdings": [
+        {
+          "security": {
+            "isin": "IEPLD3SB9WQ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 17984,
+          "marketValue": {
+            "amount": 1195216.64,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEV8TQ1GOWY4"
+          },
+          "asOf": "2026-11-30",
+          "units": 7093,
+          "marketValue": {
+            "amount": 446717.14,
+            "ccy": "GBP"
+          },
+          "notional": 2641401.1
+        },
+        {
+          "security": {
+            "isin": "DES3V08QBD82"
+          },
+          "asOf": "2026-11-30",
+          "units": 996,
+          "marketValue": {
+            "amount": 80646.12,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLZJ2SSHSJA8"
+          },
+          "asOf": "2026-11-30",
+          "units": 14319,
+          "marketValue": {
+            "amount": 2917639.44,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEC27NGXCEY5"
+          },
+          "asOf": "2026-11-30",
+          "units": -10262,
+          "marketValue": {
+            "amount": -588012.6,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEM7WCRC9MT8"
+          },
+          "asOf": "2026-11-30",
+          "units": -5967,
+          "marketValue": {
+            "amount": -656549.01,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRROJYG8DL68"
+          },
+          "asOf": "2026-11-30",
+          "units": 8227,
+          "marketValue": {
+            "amount": 834217.8,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLGO129RLQE4"
+          },
+          "asOf": "2026-11-30",
+          "units": 9794,
+          "marketValue": {
+            "amount": 1408866.9,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEWO6CY2ZG65"
+          },
+          "asOf": "2026-11-30",
+          "units": 13623,
+          "marketValue": {
+            "amount": 369183.3,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLB9NEV58KJ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 18220,
+          "marketValue": {
+            "amount": 3632339.2,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IE58QGG4SSI5"
+          },
+          "asOf": "2026-11-30",
+          "units": 8808,
+          "marketValue": {
+            "amount": 1375193.04,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLDR6LE0H4E0"
+          },
+          "asOf": "2026-11-30",
+          "units": 9387,
+          "marketValue": {
+            "amount": 2167458.3,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLJXC8U625W7"
+          },
+          "asOf": "2026-11-30",
+          "units": 12203,
+          "marketValue": {
+            "amount": 1307551.45,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLKLKRGWQ114"
+          },
+          "asOf": "2026-11-30",
+          "units": 2873,
+          "marketValue": {
+            "amount": 150602.66,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NL7IPU1E0ZZ4"
+          },
+          "asOf": "2026-11-30",
+          "units": -7980,
+          "marketValue": {
+            "amount": -790339.2,
+            "ccy": "EUR"
+          },
+          "notional": -2746209.16
+        },
+        {
+          "security": {
+            "isin": "DE14REMUU7G9"
+          },
+          "asOf": "2026-11-30",
+          "units": 14542,
+          "marketValue": {
+            "amount": 2126331.24,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEMD26HSWZ81"
+          },
+          "asOf": "2026-11-30",
+          "units": 4041,
+          "marketValue": {
+            "amount": 811190.34,
+            "ccy": "GBP"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "NLO0M8FONYZ0"
+          },
+          "asOf": "2026-11-30",
+          "units": 1824,
+          "marketValue": {
+            "amount": 201479.04,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "FRYEWFPL5L47"
+          },
+          "asOf": "2026-11-30",
+          "units": -5625,
+          "marketValue": {
+            "amount": -330187.5,
+            "ccy": "USD"
+          },
+          "notional": -1156894.99
+        },
+        {
+          "security": {
+            "isin": "DEGLZPZBPT75"
+          },
+          "asOf": "2026-11-30",
+          "units": 3638,
+          "marketValue": {
+            "amount": 331967.5,
+            "ccy": "USD"
+          },
+          "notional": null
+        }
+      ],
+      "trades": [
+        {
+          "tradeId": "BT975114",
+          "isin": "NLO0M8FONYZ0",
+          "tradeDate": "2026-11-11",
+          "direction": "Sell",
+          "units": 4737,
+          "price": {
+            "amount": 189.42,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT172024",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-15",
+          "direction": "Sell",
+          "units": 3659,
+          "price": {
+            "amount": 243.75,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT516212",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-21",
+          "direction": "Sell",
+          "units": 1674,
+          "price": {
+            "amount": 45.48,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT366204",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 1948,
+          "price": {
+            "amount": 123.82,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT963339",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-14",
+          "direction": "Buy",
+          "units": 10,
+          "price": {
+            "amount": 247.79,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT973710",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-31",
+          "direction": "Sell",
+          "units": 836,
+          "price": {
+            "amount": 37.23,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT461507",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-03",
+          "direction": "Buy",
+          "units": 3850,
+          "price": {
+            "amount": 245.15,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT775535",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 1594,
+          "price": {
+            "amount": 249.74,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT765678",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-14",
+          "direction": "Sell",
+          "units": 4442,
+          "price": {
+            "amount": 195.97,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT863193",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 2032,
+          "price": {
+            "amount": 220.37,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT994611",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-16",
+          "direction": "Sell",
+          "units": 1023,
+          "price": {
+            "amount": 168.17,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT236099",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-18",
+          "direction": "Sell",
+          "units": 2286,
+          "price": {
+            "amount": 122.1,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT498387",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-26",
+          "direction": "Buy",
+          "units": 2290,
+          "price": {
+            "amount": 236.42,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT227502",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-02",
+          "direction": "Buy",
+          "units": 1678,
+          "price": {
+            "amount": 144.72,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT804098",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-25",
+          "direction": "Buy",
+          "units": 4428,
+          "price": {
+            "amount": 162.7,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT418390",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-11",
+          "direction": "Sell",
+          "units": 2096,
+          "price": {
+            "amount": 73.69,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT706589",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-11",
+          "direction": "Buy",
+          "units": 235,
+          "price": {
+            "amount": 65.08,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT996081",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 1996,
+          "price": {
+            "amount": 248.02,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT792218",
+          "isin": "DES3V08QBD82",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 3879,
+          "price": {
+            "amount": 35.24,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT278828",
+          "isin": "NLJXC8U625W7",
+          "tradeDate": "2026-11-17",
+          "direction": "Buy",
+          "units": 1656,
+          "price": {
+            "amount": 195.13,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT922043",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-04",
+          "direction": "Sell",
+          "units": 3425,
+          "price": {
+            "amount": 152.72,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT919423",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-28",
+          "direction": "Buy",
+          "units": 3395,
+          "price": {
+            "amount": 199.6,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT718034",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-07",
+          "direction": "Sell",
+          "units": 2453,
+          "price": {
+            "amount": 13.84,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT997215",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-05",
+          "direction": "Sell",
+          "units": 2471,
+          "price": {
+            "amount": 120.35,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT246447",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-22",
+          "direction": "Sell",
+          "units": 2468,
+          "price": {
+            "amount": 101.33,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT136043",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 4998,
+          "price": {
+            "amount": 196.12,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT652683",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-20",
+          "direction": "Sell",
+          "units": 723,
+          "price": {
+            "amount": 10.83,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT356854",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-06",
+          "direction": "Sell",
+          "units": 4692,
+          "price": {
+            "amount": 240.85,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT809540",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-28",
+          "direction": "Sell",
+          "units": 2416,
+          "price": {
+            "amount": 146.07,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT491657",
+          "isin": "NLB9NEV58KJ0",
+          "tradeDate": "2026-11-06",
+          "direction": "Sell",
+          "units": 4138,
+          "price": {
+            "amount": 54.37,
+            "ccy": "GBP"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT333325",
+          "isin": "DEV8TQ1GOWY4",
+          "tradeDate": "2026-11-04",
+          "direction": "Sell",
+          "units": 3883,
+          "price": {
+            "amount": 197.86,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT393411",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-20",
+          "direction": "Buy",
+          "units": 2733,
+          "price": {
+            "amount": 190.18,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT686330",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-04",
+          "direction": "Buy",
+          "units": 3265,
+          "price": {
+            "amount": 59.88,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT195732",
+          "isin": "IEIB2KSL7335",
+          "tradeDate": "2026-11-16",
+          "direction": "Buy",
+          "units": 2499,
+          "price": {
+            "amount": 40.58,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT335898",
+          "isin": "NLO0M8FONYZ0",
+          "tradeDate": "2026-11-08",
+          "direction": "Sell",
+          "units": 2127,
+          "price": {
+            "amount": 89.87,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT900307",
+          "isin": "NLDR6LE0H4E0",
+          "tradeDate": "2026-11-26",
+          "direction": "Sell",
+          "units": 1683,
+          "price": {
+            "amount": 212.36,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT435565",
+          "isin": "IEPLD3SB9WQ0",
+          "tradeDate": "2026-11-28",
+          "direction": "Buy",
+          "units": 3491,
+          "price": {
+            "amount": 18.55,
+            "ccy": "USD"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT455365",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-19",
+          "direction": "Buy",
+          "units": 4478,
+          "price": {
+            "amount": 213.02,
+            "ccy": "EUR"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT363962",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-19",
+          "direction": "Buy",
+          "units": 4206,
+          "price": {
+            "amount": 109.28,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT862332",
+          "isin": "IEC27NGXCEY5",
+          "tradeDate": "2026-11-19",
+          "direction": "Sell",
+          "units": 1513,
+          "price": {
+            "amount": 147.08,
+            "ccy": "EUR"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT359850",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-19",
+          "direction": "Buy",
+          "units": 3557,
+          "price": {
+            "amount": 108.66,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT741091",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 305,
+          "price": {
+            "amount": 172.77,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT685263",
+          "isin": "DE14REMUU7G9",
+          "tradeDate": "2026-11-04",
+          "direction": "Sell",
+          "units": 2462,
+          "price": {
+            "amount": 122.58,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT407379",
+          "isin": "NL7IPU1E0ZZ4",
+          "tradeDate": "2026-11-07",
+          "direction": "Buy",
+          "units": 122,
+          "price": {
+            "amount": 208.5,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT624635",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-13",
+          "direction": "Sell",
+          "units": 2041,
+          "price": {
+            "amount": 149.74,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT125363",
+          "isin": "IEN9766REGQ7",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 913,
+          "price": {
+            "amount": 166.1,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT406041",
+          "isin": "DEP3LR9PTAH2",
+          "tradeDate": "2026-11-23",
+          "direction": "Sell",
+          "units": 4243,
+          "price": {
+            "amount": 179.69,
+            "ccy": "EUR"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT113154",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-23",
+          "direction": "Sell",
+          "units": 567,
+          "price": {
+            "amount": 241.07,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT235962",
+          "isin": "FRYEWFPL5L47",
+          "tradeDate": "2026-11-10",
+          "direction": "Buy",
+          "units": 3436,
+          "price": {
+            "amount": 177.56,
+            "ccy": "USD"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT108946",
+          "isin": "DEGLZPZBPT75",
+          "tradeDate": "2026-11-09",
+          "direction": "Sell",
+          "units": 2416,
+          "price": {
+            "amount": 181.94,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT681260",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-04",
+          "direction": "Buy",
+          "units": 2997,
+          "price": {
+            "amount": 145.69,
+            "ccy": "USD"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT181395",
+          "isin": "IE58QGG4SSI5",
+          "tradeDate": "2026-11-17",
+          "direction": "Buy",
+          "units": 2033,
+          "price": {
+            "amount": 219.17,
+            "ccy": "EUR"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT253806",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-11",
+          "direction": "Buy",
+          "units": 1146,
+          "price": {
+            "amount": 124.24,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT156957",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-19",
+          "direction": "Sell",
+          "units": 3623,
+          "price": {
+            "amount": 101.4,
+            "ccy": "USD"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT485285",
+          "isin": "FRXQF6SLSOL7",
+          "tradeDate": "2026-11-13",
+          "direction": "Sell",
+          "units": 4426,
+          "price": {
+            "amount": 213.98,
+            "ccy": "EUR"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "8O3A003KOUD33IDT6L19",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT670204",
+          "isin": "DEMD26HSWZ81",
+          "tradeDate": "2026-11-12",
+          "direction": "Buy",
+          "units": 2250,
+          "price": {
+            "amount": 186.33,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT383517",
+          "isin": "NLKLKRGWQ114",
+          "tradeDate": "2026-11-18",
+          "direction": "Buy",
+          "units": 2470,
+          "price": {
+            "amount": 238.08,
+            "ccy": "GBP"
+          },
+          "venueMic": "XPAR",
+          "counterparty": {
+            "lei": "RHPT002UY9B4H01U8320",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT410073",
+          "isin": "IEWO6CY2ZG65",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 2533,
+          "price": {
+            "amount": 28.21,
+            "ccy": "USD"
+          },
+          "venueMic": "XETR",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT293304",
+          "isin": "IEYQ0QAABNF4",
+          "tradeDate": "2026-11-16",
+          "direction": "Buy",
+          "units": 3025,
+          "price": {
+            "amount": 92.84,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        },
+        {
+          "tradeId": "BT564221",
+          "isin": "DEM7WCRC9MT8",
+          "tradeDate": "2026-11-08",
+          "direction": "Sell",
+          "units": 2160,
+          "price": {
+            "amount": 9.8,
+            "ccy": "GBP"
+          },
+          "venueMic": "XDUB",
+          "counterparty": {
+            "lei": "A0XU00NGOSAS1J8H3048",
+            "name": "Broker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "",
+      "name": "Beacon Unnamed Sleeve",
+      "legalEntityId": "FMXX00O2ETHQ1TV9PT58",
+      "baseCcy": "EUR",
+      "nav": {
+        "amount": 5159798.34,
+        "ccy": "EUR"
+      },
+      "holdings": [
+        {
+          "security": {
+            "isin": "NLDR6LE0H4E0"
+          },
+          "asOf": "2026-11-30",
+          "units": 16453,
+          "marketValue": {
+            "amount": 1334338.3,
+            "ccy": "EUR"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "IEIB2KSL7335"
+          },
+          "asOf": "2026-11-30",
+          "units": 15005,
+          "marketValue": {
+            "amount": 3675174.65,
+            "ccy": "USD"
+          },
+          "notional": null
+        }
+      ],
+      "trades": [
+        {
+          "tradeId": "BT695112",
+          "isin": "NLB9NEV58KJ0",
+          "tradeDate": "2026-11-27",
+          "direction": "Buy",
+          "units": 770,
+          "price": {
+            "amount": 68.92,
+            "ccy": "GBP"
+          },
+          "venueMic": "XNYS",
+          "counterparty": {
+            "lei": "QPRD00G1RFML9PELR027",
+            "name": "Broker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "BCN-XX",
+      "name": "Beacon Legacy Fund",
+      "legalEntityId": "LIEL00DN8C7VJ6179595",
+      "baseCcy": "EURO",
+      "nav": {
+        "amount": 3457704.97,
+        "ccy": "EURO"
+      },
+      "holdings": [
+        {
+          "security": {
+            "isin": "DEGLZPZBPT75"
+          },
+          "asOf": "2026-11-30",
+          "units": 4780,
+          "marketValue": {
+            "amount": 1054707.0,
+            "ccy": "USD"
+          },
+          "notional": null
+        },
+        {
+          "security": {
+            "isin": "DEP3LR9PTAH2"
+          },
+          "asOf": "2026-11-30",
+          "units": 14509,
+          "marketValue": {
+            "amount": 2302288.12,
+            "ccy": "EUR"
+          },
+          "notional": null
+        }
+      ],
+      "trades": [
+        {
+          "tradeId": "BT463975",
+          "isin": "FRROJYG8DL68",
+          "tradeDate": "2026-11-18",
+          "direction": "Sell",
+          "units": 4061,
+          "price": {
+            "amount": 171.43,
+            "ccy": "GBP"
+          },
+          "venueMic": "XLON",
+          "counterparty": {
+            "lei": "4BDC003O8PQPXOPR8V73",
+            "name": "Broker"
+          }
+        }
+      ]
+    }
+  ]
+}
